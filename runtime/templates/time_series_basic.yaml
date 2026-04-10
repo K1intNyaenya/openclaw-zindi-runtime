@@ -1,0 +1,14 @@
+name: time_series_basic
+task_type: time_series
+metric_name: rmse
+model_name: lightgbm
+validation:
+  strategy: time_series_split
+  n_splits: 5
+prediction_type: value
+ensemble:
+  enabled: false
+  strategy: none
+notes:
+  - Requires chronological validation
+  - Add lag and rolling features carefully

@@ -1,0 +1,24 @@
+# Local environment and credential files
+.env
+.env.local
+.env.*
+runtime/.env
+runtime/.env.*
+
+# Virtual environments and caches
+runtime/myenv/
+__pycache__/
+*.pyc
+runtime/artifacts/
+runtime/**/__pycache__/
+
+# Sensitive key and certificate files
+**/*.key
+**/*.pem
+**/*.crt
+**/*.p12
+**/*.jks
+
+# Generic credentials and secrets
+**/credentials*
+**/secrets*

@@ -1,0 +1,14 @@
+name: vision_classification
+task_type: vision
+metric_name: accuracy
+model_name: vision_transfer_baseline
+validation:
+  strategy: stratified_kfold
+  n_splits: 5
+prediction_type: probability
+ensemble:
+  enabled: false
+  strategy: none
+notes:
+  - Use transfer learning before custom architectures
+  - Current runtime pipeline does not yet fully implement vision workflows

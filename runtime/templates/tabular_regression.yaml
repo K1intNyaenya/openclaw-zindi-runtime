@@ -1,0 +1,14 @@
+name: tabular_regression
+task_type: regression
+metric_name: rmse
+model_name: catboost
+validation:
+  strategy: kfold
+  n_splits: 5
+prediction_type: value
+ensemble:
+  enabled: true
+  strategy: average
+notes:
+  - Start with strong tree-based regressors
+  - Validate residual behavior and fold variance

@@ -1,0 +1,8 @@
+# Competition-specific override example
+# Copy and rename this file to <competition-slug>.yaml when inference needs help.
+
+template_name: tabular_binary
+metric_name: roc_auc
+# target_column: target
+# id_column: ID
+# model_name: catboost

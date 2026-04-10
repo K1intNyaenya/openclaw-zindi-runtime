@@ -1,0 +1,14 @@
+name: tabular_multiclass
+task_type: multiclass
+metric_name: log_loss
+model_name: catboost
+validation:
+  strategy: stratified_kfold
+  n_splits: 5
+prediction_type: probability
+ensemble:
+  enabled: true
+  strategy: average
+notes:
+  - Use probability-based evaluation
+  - Confirm target classes and submission columns carefully

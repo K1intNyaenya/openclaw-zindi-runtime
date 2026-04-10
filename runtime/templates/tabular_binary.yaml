@@ -1,0 +1,14 @@
+name: tabular_binary
+task_type: binary
+metric_name: roc_auc
+model_name: catboost
+validation:
+  strategy: stratified_kfold
+  n_splits: 5
+prediction_type: probability
+ensemble:
+  enabled: true
+  strategy: average
+notes:
+  - Strong default for binary tabular competitions
+  - Prefer CatBoost/LightGBM/XGBoost comparisons before deeper search

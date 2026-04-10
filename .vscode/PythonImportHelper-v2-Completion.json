@@ -1,0 +1,1259 @@
+[
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Iterable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "BeautifulSoup",
+        "importPath": "bs4",
+        "description": "bs4",
+        "isExtraImport": true,
+        "detail": "bs4",
+        "documentation": {}
+    },
+    {
+        "label": "BeautifulSoup",
+        "importPath": "bs4",
+        "description": "bs4",
+        "isExtraImport": true,
+        "detail": "bs4",
+        "documentation": {}
+    },
+    {
+        "label": "yaml",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "yaml",
+        "description": "yaml",
+        "detail": "yaml",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "field",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_features",
+        "importPath": "pipeline.features",
+        "description": "pipeline.features",
+        "isExtraImport": true,
+        "detail": "pipeline.features",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_features",
+        "importPath": "pipeline.features",
+        "description": "pipeline.features",
+        "isExtraImport": true,
+        "detail": "pipeline.features",
+        "documentation": {}
+    },
+    {
+        "label": "accuracy_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "log_loss",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "mean_absolute_error",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "mean_squared_error",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "roc_auc_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "pipeline.evaluate",
+        "description": "pipeline.evaluate",
+        "isExtraImport": true,
+        "detail": "pipeline.evaluate",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate_predictions",
+        "importPath": "pipeline.evaluate",
+        "description": "pipeline.evaluate",
+        "isExtraImport": true,
+        "detail": "pipeline.evaluate",
+        "documentation": {}
+    },
+    {
+        "label": "choose_metric_name",
+        "importPath": "pipeline.evaluate",
+        "description": "pipeline.evaluate",
+        "isExtraImport": true,
+        "detail": "pipeline.evaluate",
+        "documentation": {}
+    },
+    {
+        "label": "choose_metric_name",
+        "importPath": "pipeline.evaluate",
+        "description": "pipeline.evaluate",
+        "isExtraImport": true,
+        "detail": "pipeline.evaluate",
+        "documentation": {}
+    },
+    {
+        "label": "CatBoostClassifier",
+        "importPath": "catboost",
+        "description": "catboost",
+        "isExtraImport": true,
+        "detail": "catboost",
+        "documentation": {}
+    },
+    {
+        "label": "CatBoostRegressor",
+        "importPath": "catboost",
+        "description": "catboost",
+        "isExtraImport": true,
+        "detail": "catboost",
+        "documentation": {}
+    },
+    {
+        "label": "LGBMClassifier",
+        "importPath": "lightgbm",
+        "description": "lightgbm",
+        "isExtraImport": true,
+        "detail": "lightgbm",
+        "documentation": {}
+    },
+    {
+        "label": "LGBMRegressor",
+        "importPath": "lightgbm",
+        "description": "lightgbm",
+        "isExtraImport": true,
+        "detail": "lightgbm",
+        "documentation": {}
+    },
+    {
+        "label": "XGBClassifier",
+        "importPath": "xgboost",
+        "description": "xgboost",
+        "isExtraImport": true,
+        "detail": "xgboost",
+        "documentation": {}
+    },
+    {
+        "label": "XGBRegressor",
+        "importPath": "xgboost",
+        "description": "xgboost",
+        "isExtraImport": true,
+        "detail": "xgboost",
+        "documentation": {}
+    },
+    {
+        "label": "KFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "StratifiedKFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "create_model",
+        "importPath": "pipeline.models",
+        "description": "pipeline.models",
+        "isExtraImport": true,
+        "detail": "pipeline.models",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "Orchestrator",
+        "importPath": "orchestrator",
+        "description": "orchestrator",
+        "isExtraImport": true,
+        "detail": "orchestrator",
+        "documentation": {}
+    },
+    {
+        "label": "ZindiClient",
+        "importPath": "zindi_client",
+        "description": "zindi_client",
+        "isExtraImport": true,
+        "detail": "zindi_client",
+        "documentation": {}
+    },
+    {
+        "label": "ZindiError",
+        "importPath": "zindi_client",
+        "description": "zindi_client",
+        "isExtraImport": true,
+        "detail": "zindi_client",
+        "documentation": {}
+    },
+    {
+        "label": "ZindiClient",
+        "importPath": "zindi_client",
+        "description": "zindi_client",
+        "isExtraImport": true,
+        "detail": "zindi_client",
+        "documentation": {}
+    },
+    {
+        "label": "summarize_competition_html",
+        "importPath": "challenges.parser",
+        "description": "challenges.parser",
+        "isExtraImport": true,
+        "detail": "challenges.parser",
+        "documentation": {}
+    },
+    {
+        "label": "infer_competition_profile",
+        "importPath": "challenges.infer",
+        "description": "challenges.infer",
+        "isExtraImport": true,
+        "detail": "challenges.infer",
+        "documentation": {}
+    },
+    {
+        "label": "write_inferred_competition_config",
+        "importPath": "config.generator",
+        "description": "config.generator",
+        "isExtraImport": true,
+        "detail": "config.generator",
+        "documentation": {}
+    },
+    {
+        "label": "merge_runtime_config",
+        "importPath": "templates.loader",
+        "description": "templates.loader",
+        "isExtraImport": true,
+        "detail": "templates.loader",
+        "documentation": {}
+    },
+    {
+        "label": "load_dataset_metadata",
+        "importPath": "pipeline.data",
+        "description": "pipeline.data",
+        "isExtraImport": true,
+        "detail": "pipeline.data",
+        "documentation": {}
+    },
+    {
+        "label": "prepare_competition_dataset",
+        "importPath": "pipeline.data",
+        "description": "pipeline.data",
+        "isExtraImport": true,
+        "detail": "pipeline.data",
+        "documentation": {}
+    },
+    {
+        "label": "train_model",
+        "importPath": "pipeline.train",
+        "description": "pipeline.train",
+        "isExtraImport": true,
+        "detail": "pipeline.train",
+        "documentation": {}
+    },
+    {
+        "label": "ensemble_predict",
+        "importPath": "pipeline.ensemble",
+        "description": "pipeline.ensemble",
+        "isExtraImport": true,
+        "detail": "pipeline.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "validate_submission_file",
+        "importPath": "pipeline.submission",
+        "description": "pipeline.submission",
+        "isExtraImport": true,
+        "detail": "pipeline.submission",
+        "documentation": {}
+    },
+    {
+        "label": "write_inspection_summary",
+        "importPath": "storage.inspection",
+        "description": "storage.inspection",
+        "isExtraImport": true,
+        "detail": "storage.inspection",
+        "documentation": {}
+    },
+    {
+        "label": "write_run_summary",
+        "importPath": "storage.runs",
+        "description": "storage.runs",
+        "isExtraImport": true,
+        "detail": "storage.runs",
+        "documentation": {}
+    },
+    {
+        "label": "zipfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "zipfile",
+        "description": "zipfile",
+        "detail": "zipfile",
+        "documentation": {}
+    },
+    {
+        "label": "tarfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tarfile",
+        "description": "tarfile",
+        "detail": "tarfile",
+        "documentation": {}
+    },
+    {
+        "label": "urljoin",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "infer_competition_profile",
+        "kind": 2,
+        "importPath": "runtime.challenges.infer",
+        "description": "runtime.challenges.infer",
+        "peekOfCode": "def infer_competition_profile(challenge_summary: Dict, dataset_metadata: Optional[Dict] = None) -> Dict:\n    dataset_metadata = dataset_metadata or {}\n    task_type = _choose_task_type(challenge_summary, dataset_metadata)\n    metric_name = _choose_metric(challenge_summary, dataset_metadata, task_type)\n    template_name = DEFAULT_TEMPLATE_BY_TASK.get(task_type, \"tabular_binary\")\n    profile = {\n        \"task_type\": task_type,\n        \"metric_name\": metric_name,\n        \"template_name\": template_name,\n        \"id_column\": dataset_metadata.get(\"id_column\"),",
+        "detail": "runtime.challenges.infer",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_TEMPLATE_BY_TASK",
+        "kind": 5,
+        "importPath": "runtime.challenges.infer",
+        "description": "runtime.challenges.infer",
+        "peekOfCode": "DEFAULT_TEMPLATE_BY_TASK = {\n    \"binary\": \"tabular_binary\",\n    \"multiclass\": \"tabular_multiclass\",\n    \"regression\": \"tabular_regression\",\n    \"time_series\": \"time_series_basic\",\n    \"nlp\": \"text_classification\",\n    \"vision\": \"vision_classification\",\n}\ndef infer_competition_profile(challenge_summary: Dict, dataset_metadata: Optional[Dict] = None) -> Dict:\n    dataset_metadata = dataset_metadata or {}",
+        "detail": "runtime.challenges.infer",
+        "documentation": {}
+    },
+    {
+        "label": "summarize_competition_html",
+        "kind": 2,
+        "importPath": "runtime.challenges.parser",
+        "description": "runtime.challenges.parser",
+        "peekOfCode": "def summarize_competition_html(html: str, competition_slug: str, run_dir: str | None = None) -> Dict:\n    soup = BeautifulSoup(html, \"html.parser\")\n    title = _extract_title(soup)\n    text = _normalize_text(soup.get_text(\" \", strip=True))\n    links = _extract_links(soup)\n    summary = {\n        \"slug\": competition_slug,\n        \"title\": title,\n        \"metric_candidates\": _find_metric_candidates(text),\n        \"task_candidates\": _find_task_candidates(text),",
+        "detail": "runtime.challenges.parser",
+        "documentation": {}
+    },
+    {
+        "label": "METRIC_PATTERNS",
+        "kind": 5,
+        "importPath": "runtime.challenges.parser",
+        "description": "runtime.challenges.parser",
+        "peekOfCode": "METRIC_PATTERNS = {\n    \"roc_auc\": [r\"\\broc\\s*-?\\s*auc\\b\", r\"area under (the )?roc\", r\"auc score\"],\n    \"log_loss\": [r\"\\blog\\s*loss\\b\", r\"cross[- ]entropy\", r\"multi-class logarithmic loss\"],\n    \"accuracy\": [r\"\\baccuracy\\b\"],\n    \"f1\": [r\"\\bf1\\b\", r\"f1-score\", r\"f1 score\"],\n    \"rmse\": [r\"\\brmse\\b\", r\"root mean squared error\"],\n    \"mae\": [r\"\\bmae\\b\", r\"mean absolute error\"],\n    \"mape\": [r\"\\bmape\\b\", r\"mean absolute percentage error\"],\n}\nTASK_PATTERNS = {",
+        "detail": "runtime.challenges.parser",
+        "documentation": {}
+    },
+    {
+        "label": "TASK_PATTERNS",
+        "kind": 5,
+        "importPath": "runtime.challenges.parser",
+        "description": "runtime.challenges.parser",
+        "peekOfCode": "TASK_PATTERNS = {\n    \"binary\": [r\"binary classification\", r\"two classes\", r\"0/1 target\"],\n    \"multiclass\": [r\"multiclass\", r\"multi-class\", r\"multiple classes\"],\n    \"regression\": [r\"regression\", r\"continuous target\", r\"predict .* value\"],\n    \"time_series\": [r\"time series\", r\"forecast\", r\"chronological\", r\"future values\"],\n    \"nlp\": [r\"text classification\", r\"natural language\", r\"nlp\", r\"sentiment\", r\"document\"],\n    \"vision\": [r\"image classification\", r\"computer vision\", r\"images?\", r\"object detection\"],\n}\ndef summarize_competition_html(html: str, competition_slug: str, run_dir: str | None = None) -> Dict:\n    soup = BeautifulSoup(html, \"html.parser\")",
+        "detail": "runtime.challenges.parser",
+        "documentation": {}
+    },
+    {
+        "label": "build_competition_config_payload",
+        "kind": 2,
+        "importPath": "runtime.config.generator",
+        "description": "runtime.config.generator",
+        "peekOfCode": "def build_competition_config_payload(inferred_profile: Dict, dataset_metadata: Optional[Dict] = None) -> Dict:\n    dataset_metadata = dataset_metadata or {}\n    payload = {\n        \"template_name\": inferred_profile.get(\"template_name\"),\n        \"task_type\": inferred_profile.get(\"task_type\"),\n        \"metric_name\": inferred_profile.get(\"metric_name\"),\n        \"model_name\": inferred_profile.get(\"model_name\"),\n        \"id_column\": inferred_profile.get(\"id_column\") or dataset_metadata.get(\"id_column\"),\n        \"target_column\": inferred_profile.get(\"target_column\") or dataset_metadata.get(\"target_column\"),\n        \"submission_limits\": inferred_profile.get(\"submission_limits\", []),",
+        "detail": "runtime.config.generator",
+        "documentation": {}
+    },
+    {
+        "label": "load_existing_competition_config",
+        "kind": 2,
+        "importPath": "runtime.config.generator",
+        "description": "runtime.config.generator",
+        "peekOfCode": "def load_existing_competition_config(slug: str) -> Dict:\n    path = CONFIG_DIR / f\"{slug}.yaml\"\n    if not path.exists():\n        return {}\n    with open(path, \"r\", encoding=\"utf-8\") as f:\n        return yaml.safe_load(f) or {}\ndef merge_missing_fields(existing: Dict, inferred: Dict) -> Dict:\n    merged = dict(existing)\n    for key, value in inferred.items():\n        if key not in merged:",
+        "detail": "runtime.config.generator",
+        "documentation": {}
+    },
+    {
+        "label": "merge_missing_fields",
+        "kind": 2,
+        "importPath": "runtime.config.generator",
+        "description": "runtime.config.generator",
+        "peekOfCode": "def merge_missing_fields(existing: Dict, inferred: Dict) -> Dict:\n    merged = dict(existing)\n    for key, value in inferred.items():\n        if key not in merged:\n            merged[key] = value\n            continue\n        current_value = merged.get(key)\n        if isinstance(current_value, dict) and isinstance(value, dict):\n            nested = dict(current_value)\n            for nested_key, nested_value in value.items():",
+        "detail": "runtime.config.generator",
+        "documentation": {}
+    },
+    {
+        "label": "write_inferred_competition_config",
+        "kind": 2,
+        "importPath": "runtime.config.generator",
+        "description": "runtime.config.generator",
+        "peekOfCode": "def write_inferred_competition_config(\n    slug: str,\n    inferred_profile: Dict,\n    dataset_metadata: Optional[Dict] = None,\n    overwrite: bool = False,\n) -> Path:\n    CONFIG_DIR.mkdir(parents=True, exist_ok=True)\n    path = CONFIG_DIR / f\"{slug}.yaml\"\n    inferred_payload = build_competition_config_payload(inferred_profile, dataset_metadata=dataset_metadata)\n    if path.exists() and not overwrite:",
+        "detail": "runtime.config.generator",
+        "documentation": {}
+    },
+    {
+        "label": "CONFIG_DIR",
+        "kind": 5,
+        "importPath": "runtime.config.generator",
+        "description": "runtime.config.generator",
+        "peekOfCode": "CONFIG_DIR = Path(__file__).resolve().parent / \"competitions\"\ndef build_competition_config_payload(inferred_profile: Dict, dataset_metadata: Optional[Dict] = None) -> Dict:\n    dataset_metadata = dataset_metadata or {}\n    payload = {\n        \"template_name\": inferred_profile.get(\"template_name\"),\n        \"task_type\": inferred_profile.get(\"task_type\"),\n        \"metric_name\": inferred_profile.get(\"metric_name\"),\n        \"model_name\": inferred_profile.get(\"model_name\"),\n        \"id_column\": inferred_profile.get(\"id_column\") or dataset_metadata.get(\"id_column\"),\n        \"target_column\": inferred_profile.get(\"target_column\") or dataset_metadata.get(\"target_column\"),",
+        "detail": "runtime.config.generator",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if \"\" else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": "runtime.myenv.bin.activate_this",
+        "description": "runtime.myenv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": "runtime.myenv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "CompetitionBundle",
+        "kind": 6,
+        "importPath": "runtime.pipeline.data",
+        "description": "runtime.pipeline.data",
+        "peekOfCode": "class CompetitionBundle:\n    train_df: pd.DataFrame\n    test_df: pd.DataFrame\n    sample_submission_df: pd.DataFrame\n    id_column: str\n    target_column: str\n    metric_name: Optional[str]\n    task_type: str\n    categorical_features: List[str]\n    run_dir: Path",
+        "detail": "runtime.pipeline.data",
+        "documentation": {}
+    },
+    {
+        "label": "prepare_competition_dataset",
+        "kind": 2,
+        "importPath": "runtime.pipeline.data",
+        "description": "runtime.pipeline.data",
+        "peekOfCode": "def prepare_competition_dataset(data_dir: str, run_dir: str, config: Optional[Dict] = None) -> CompetitionBundle:\n    data_path = Path(data_dir)\n    run_path = Path(run_dir)\n    run_path.mkdir(parents=True, exist_ok=True)\n    train_path = _find_csv(data_path, [\"train\"])\n    test_path = _find_csv(data_path, [\"test\"])\n    submission_path = _find_csv(data_path, [\"sample\", \"submission\"])\n    config = config or {}\n    train_df = pd.read_csv(train_path)\n    test_df = pd.read_csv(test_path)",
+        "detail": "runtime.pipeline.data",
+        "documentation": {}
+    },
+    {
+        "label": "load_dataset_metadata",
+        "kind": 2,
+        "importPath": "runtime.pipeline.data",
+        "description": "runtime.pipeline.data",
+        "peekOfCode": "def load_dataset_metadata(run_dir: str) -> Dict:\n    metadata_path = Path(run_dir) / \"dataset_metadata.json\"\n    if not metadata_path.exists():\n        return {}\n    with open(metadata_path, \"r\", encoding=\"utf-8\") as f:\n        return json.load(f)\ndef _find_csv(root: Path, hints: List[str]) -> Path:\n    csv_files = sorted(\n        file_path\n        for file_path in root.rglob(\"*.csv\")",
+        "detail": "runtime.pipeline.data",
+        "documentation": {}
+    },
+    {
+        "label": "ensemble_predict",
+        "kind": 2,
+        "importPath": "runtime.pipeline.ensemble",
+        "description": "runtime.pipeline.ensemble",
+        "peekOfCode": "def ensemble_predict(models, X_test: pd.DataFrame, task_type: str):\n    _, X_clean = normalize_features(X_test.copy(), X_test.copy())\n    if task_type == \"regression\":\n        preds = [model.predict(X_clean) for model in models]\n        return np.mean(preds, axis=0)\n    if task_type == \"binary\":\n        preds = []\n        for model in models:\n            proba = model.predict_proba(X_clean)\n            preds.append(proba[:, 1] if proba.shape[1] > 1 else proba[:, 0])",
+        "detail": "runtime.pipeline.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "choose_metric_name",
+        "kind": 2,
+        "importPath": "runtime.pipeline.evaluate",
+        "description": "runtime.pipeline.evaluate",
+        "peekOfCode": "def choose_metric_name(task_type: str, requested_metric: Optional[str] = None) -> str:\n    if requested_metric:\n        return requested_metric\n    if task_type == \"regression\":\n        return \"rmse\"\n    if task_type == \"binary\":\n        return \"roc_auc\"\n    return \"log_loss\"\ndef evaluate_predictions(y_true, y_pred, task_type: str, metric_name: str) -> float:\n    y_true = np.asarray(y_true)",
+        "detail": "runtime.pipeline.evaluate",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate_predictions",
+        "kind": 2,
+        "importPath": "runtime.pipeline.evaluate",
+        "description": "runtime.pipeline.evaluate",
+        "peekOfCode": "def evaluate_predictions(y_true, y_pred, task_type: str, metric_name: str) -> float:\n    y_true = np.asarray(y_true)\n    y_pred = np.asarray(y_pred)\n    metric_name = metric_name.lower()\n    if metric_name == \"roc_auc\":\n        return float(roc_auc_score(y_true, y_pred))\n    if metric_name == \"accuracy\":\n        if y_pred.ndim > 1:\n            y_pred = y_pred.argmax(axis=1)\n        else:",
+        "detail": "runtime.pipeline.evaluate",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_features",
+        "kind": 2,
+        "importPath": "runtime.pipeline.features",
+        "description": "runtime.pipeline.features",
+        "peekOfCode": "def normalize_features(train_df: pd.DataFrame, test_df: pd.DataFrame):\n    train = train_df.copy()\n    test = test_df.copy()\n    for column in train.columns:\n        train_series = train[column]\n        test_series = test[column] if column in test.columns else None\n        if _looks_like_datetime_column(column, train_series):\n            train, test = _expand_datetime_column(train, test, column)\n            continue\n        if pd.api.types.is_bool_dtype(train_series):",
+        "detail": "runtime.pipeline.features",
+        "documentation": {}
+    },
+    {
+        "label": "create_model",
+        "kind": 2,
+        "importPath": "runtime.pipeline.models",
+        "description": "runtime.pipeline.models",
+        "peekOfCode": "def create_model(task_type: str, model_name: str = \"lightgbm\", fast_mode: bool = False):\n    catboost_iters = 120 if fast_mode else 400\n    xgb_estimators = 120 if fast_mode else 400\n    lgbm_estimators = 150 if fast_mode else 500\n    if task_type == \"regression\":\n        if model_name == \"catboost\":\n            return CatBoostRegressor(verbose=50 if fast_mode else 0, random_state=42, iterations=catboost_iters)\n        if model_name == \"xgboost\":\n            return XGBRegressor(random_state=42, n_estimators=xgb_estimators)\n        return LGBMRegressor(random_state=42, n_estimators=lgbm_estimators)",
+        "detail": "runtime.pipeline.models",
+        "documentation": {}
+    },
+    {
+        "label": "validate_submission_file",
+        "kind": 2,
+        "importPath": "runtime.pipeline.submission",
+        "description": "runtime.pipeline.submission",
+        "peekOfCode": "def validate_submission_file(submission_file: str, sample_submission_file: str) -> None:\n    submission_path = Path(submission_file)\n    sample_path = Path(sample_submission_file)\n    if not submission_path.exists():\n        raise FileNotFoundError(f\"Submission file not found: {submission_file}\")\n    if not sample_path.exists():\n        raise FileNotFoundError(f\"Sample submission file not found: {sample_submission_file}\")\n    submission_df = pd.read_csv(submission_path)\n    sample_df = pd.read_csv(sample_path)\n    if list(submission_df.columns) != list(sample_df.columns):",
+        "detail": "runtime.pipeline.submission",
+        "documentation": {}
+    },
+    {
+        "label": "train_model",
+        "kind": 2,
+        "importPath": "runtime.pipeline.train",
+        "description": "runtime.pipeline.train",
+        "peekOfCode": "def train_model(\n    X: pd.DataFrame,\n    y: pd.Series,\n    task_type: str,\n    metric_name: Optional[str] = None,\n    categorical_features: Optional[List[str]] = None,\n    model_name: str = \"lightgbm\",\n    fast_mode: bool = True,\n) -> Tuple[list, float, float]:\n    metric = choose_metric_name(task_type=task_type, requested_metric=metric_name)",
+        "detail": "runtime.pipeline.train",
+        "documentation": {}
+    },
+    {
+        "label": "StrategyStep",
+        "kind": 6,
+        "importPath": "runtime.r1.optimizer",
+        "description": "runtime.r1.optimizer",
+        "peekOfCode": "class StrategyStep:\n    name: str\n    params: Dict[str, Any] = field(default_factory=dict)\nclass StrategyPlanner:\n    \"\"\"\n    Lightweight strategy scaffold for future autonomous search.\n    For now it emits a deterministic baseline plan instead of pretending to do RL.\n    \"\"\"\n    def build_plan(self) -> List[StrategyStep]:\n        return [",
+        "detail": "runtime.r1.optimizer",
+        "documentation": {}
+    },
+    {
+        "label": "StrategyPlanner",
+        "kind": 6,
+        "importPath": "runtime.r1.optimizer",
+        "description": "runtime.r1.optimizer",
+        "peekOfCode": "class StrategyPlanner:\n    \"\"\"\n    Lightweight strategy scaffold for future autonomous search.\n    For now it emits a deterministic baseline plan instead of pretending to do RL.\n    \"\"\"\n    def build_plan(self) -> List[StrategyStep]:\n        return [\n            StrategyStep(name=\"discover_data_schema\"),\n            StrategyStep(name=\"train_lightgbm_baseline\"),\n            StrategyStep(name=\"generate_submission\"),",
+        "detail": "runtime.r1.optimizer",
+        "documentation": {}
+    },
+    {
+        "label": "write_inspection_summary",
+        "kind": 2,
+        "importPath": "runtime.storage.inspection",
+        "description": "runtime.storage.inspection",
+        "peekOfCode": "def write_inspection_summary(run_dir: str, payload: Dict) -> None:\n    path = Path(run_dir)\n    path.mkdir(parents=True, exist_ok=True)\n    with open(path / \"inspection_summary.json\", \"w\", encoding=\"utf-8\") as f:\n        json.dump(payload, f, indent=2)",
+        "detail": "runtime.storage.inspection",
+        "documentation": {}
+    },
+    {
+        "label": "write_run_summary",
+        "kind": 2,
+        "importPath": "runtime.storage.runs",
+        "description": "runtime.storage.runs",
+        "peekOfCode": "def write_run_summary(run_dir: str, payload: Dict) -> None:\n    path = Path(run_dir)\n    path.mkdir(parents=True, exist_ok=True)\n    with open(path / \"run_summary.json\", \"w\", encoding=\"utf-8\") as f:\n        json.dump(payload, f, indent=2)",
+        "detail": "runtime.storage.runs",
+        "documentation": {}
+    },
+    {
+        "label": "load_template",
+        "kind": 2,
+        "importPath": "runtime.templates.loader",
+        "description": "runtime.templates.loader",
+        "peekOfCode": "def load_template(template_name: str) -> Dict:\n    template_path = BASE_DIR / f\"{template_name}.yaml\"\n    if not template_path.exists():\n        raise FileNotFoundError(f\"Template not found: {template_path}\")\n    with open(template_path, \"r\", encoding=\"utf-8\") as f:\n        return yaml.safe_load(f) or {}\ndef load_competition_override(slug: str) -> Dict:\n    override_path = CONFIG_DIR / f\"{slug}.yaml\"\n    if not override_path.exists():\n        return {}",
+        "detail": "runtime.templates.loader",
+        "documentation": {}
+    },
+    {
+        "label": "load_competition_override",
+        "kind": 2,
+        "importPath": "runtime.templates.loader",
+        "description": "runtime.templates.loader",
+        "peekOfCode": "def load_competition_override(slug: str) -> Dict:\n    override_path = CONFIG_DIR / f\"{slug}.yaml\"\n    if not override_path.exists():\n        return {}\n    with open(override_path, \"r\", encoding=\"utf-8\") as f:\n        return yaml.safe_load(f) or {}\ndef merge_runtime_config(template_name: str, slug: str, inferred_profile: Dict) -> Dict:\n    template = load_template(template_name)\n    override = load_competition_override(slug)\n    merged = dict(template)",
+        "detail": "runtime.templates.loader",
+        "documentation": {}
+    },
+    {
+        "label": "merge_runtime_config",
+        "kind": 2,
+        "importPath": "runtime.templates.loader",
+        "description": "runtime.templates.loader",
+        "peekOfCode": "def merge_runtime_config(template_name: str, slug: str, inferred_profile: Dict) -> Dict:\n    template = load_template(template_name)\n    override = load_competition_override(slug)\n    merged = dict(template)\n    merged.update(inferred_profile)\n    merged.update(override)\n    return merged",
+        "detail": "runtime.templates.loader",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "runtime.templates.loader",
+        "description": "runtime.templates.loader",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent\nCONFIG_DIR = BASE_DIR.parent / \"config\" / \"competitions\"\ndef load_template(template_name: str) -> Dict:\n    template_path = BASE_DIR / f\"{template_name}.yaml\"\n    if not template_path.exists():\n        raise FileNotFoundError(f\"Template not found: {template_path}\")\n    with open(template_path, \"r\", encoding=\"utf-8\") as f:\n        return yaml.safe_load(f) or {}\ndef load_competition_override(slug: str) -> Dict:\n    override_path = CONFIG_DIR / f\"{slug}.yaml\"",
+        "detail": "runtime.templates.loader",
+        "documentation": {}
+    },
+    {
+        "label": "CONFIG_DIR",
+        "kind": 5,
+        "importPath": "runtime.templates.loader",
+        "description": "runtime.templates.loader",
+        "peekOfCode": "CONFIG_DIR = BASE_DIR.parent / \"config\" / \"competitions\"\ndef load_template(template_name: str) -> Dict:\n    template_path = BASE_DIR / f\"{template_name}.yaml\"\n    if not template_path.exists():\n        raise FileNotFoundError(f\"Template not found: {template_path}\")\n    with open(template_path, \"r\", encoding=\"utf-8\") as f:\n        return yaml.safe_load(f) or {}\ndef load_competition_override(slug: str) -> Dict:\n    override_path = CONFIG_DIR / f\"{slug}.yaml\"\n    if not override_path.exists():",
+        "detail": "runtime.templates.loader",
+        "documentation": {}
+    },
+    {
+        "label": "build_parser",
+        "kind": 2,
+        "importPath": "runtime.main",
+        "description": "runtime.main",
+        "peekOfCode": "def build_parser() -> argparse.ArgumentParser:\n    parser = argparse.ArgumentParser(\n        description=\"Zindi runtime: discover competitions, enroll, download data, train a baseline, and submit predictions.\"\n    )\n    subparsers = parser.add_subparsers(dest=\"command\", required=True)\n    discover = subparsers.add_parser(\"discover\", help=\"List open competitions\")\n    discover.add_argument(\"--limit\", type=int, default=10, help=\"Max competitions to print\")\n    enroll = subparsers.add_parser(\"enroll\", help=\"Enroll in a competition\")\n    enroll.add_argument(\"competition\", help=\"Competition slug\")\n    download = subparsers.add_parser(\"download\", help=\"Download competition files\")",
+        "detail": "runtime.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "runtime.main",
+        "description": "runtime.main",
+        "peekOfCode": "def main() -> int:\n    parser = build_parser()\n    args = parser.parse_args()\n    try:\n        client = ZindiClient.from_env()\n        client.login()\n        orchestrator = Orchestrator(client=client)\n        if args.command == \"discover\":\n            competitions = client.list_open_competitions(limit=args.limit)\n            if not competitions:",
+        "detail": "runtime.main",
+        "documentation": {}
+    },
+    {
+        "label": "RunArtifacts",
+        "kind": 6,
+        "importPath": "runtime.orchestrator",
+        "description": "runtime.orchestrator",
+        "peekOfCode": "class RunArtifacts:\n    competition_slug: str\n    data_dir: Path\n    run_dir: Path\n    submission_file: Path\n    score: float\n    metric: str\n    challenge_summary: Dict\n    inferred_profile: Dict\n    runtime_config: Dict",
+        "detail": "runtime.orchestrator",
+        "documentation": {}
+    },
+    {
+        "label": "Orchestrator",
+        "kind": 6,
+        "importPath": "runtime.orchestrator",
+        "description": "runtime.orchestrator",
+        "peekOfCode": "class Orchestrator:\n    def __init__(self, client: ZindiClient):\n        self.client = client\n    def inspect_competition(self, competition_slug: str, artifact_root: str, write_config: bool = True) -> Dict[str, str | float]:\n        artifact_root_path = Path(artifact_root)\n        run_dir = artifact_root_path / \"inspections\" / competition_slug\n        run_dir.mkdir(parents=True, exist_ok=True)\n        competition_html = self.client.get_competition_page(competition_slug)\n        challenge_summary = summarize_competition_html(\n            html=competition_html,",
+        "detail": "runtime.orchestrator",
+        "documentation": {}
+    },
+    {
+        "label": "ZindiError",
+        "kind": 6,
+        "importPath": "runtime.zindi_client",
+        "description": "runtime.zindi_client",
+        "peekOfCode": "class ZindiError(Exception):\n    pass\nclass ZindiClient:\n    def __init__(self, username: str, password: str, base_url: str = \"https://zindi.africa\", api_base_url: str = \"https://api.zindi.africa/v1\"):\n        if not username or not password:\n            raise ZindiError(\"ZINDI_USERNAME and ZINDI_PASSWORD must be set\")\n        self.session = requests.Session()\n        self.session.headers.update(\n            {\n                \"User-Agent\": \"Mozilla/5.0 (X11; Linux x86_64) OpenClaw-ZindiRuntime/0.1\",",
+        "detail": "runtime.zindi_client",
+        "documentation": {}
+    },
+    {
+        "label": "ZindiClient",
+        "kind": 6,
+        "importPath": "runtime.zindi_client",
+        "description": "runtime.zindi_client",
+        "peekOfCode": "class ZindiClient:\n    def __init__(self, username: str, password: str, base_url: str = \"https://zindi.africa\", api_base_url: str = \"https://api.zindi.africa/v1\"):\n        if not username or not password:\n            raise ZindiError(\"ZINDI_USERNAME and ZINDI_PASSWORD must be set\")\n        self.session = requests.Session()\n        self.session.headers.update(\n            {\n                \"User-Agent\": \"Mozilla/5.0 (X11; Linux x86_64) OpenClaw-ZindiRuntime/0.1\",\n                \"Referer\": base_url,\n                \"Current-Url\": f\"{base_url.rstrip('/')}/signin\",",
+        "detail": "runtime.zindi_client",
+        "documentation": {}
+    },
+    {
+        "label": "load_local_env",
+        "kind": 2,
+        "importPath": "runtime.zindi_client",
+        "description": "runtime.zindi_client",
+        "peekOfCode": "def load_local_env(start_path: Optional[str] = None) -> None:\n    base = Path(start_path or __file__).resolve().parent\n    candidates = [base / \".env\", base.parent / \".env\"]\n    for env_path in candidates:\n        if not env_path.exists():\n            continue\n        for raw_line in env_path.read_text(encoding=\"utf-8\").splitlines():\n            line = raw_line.strip()\n            if not line or line.startswith(\"#\") or \"=\" not in line:\n                continue",
+        "detail": "runtime.zindi_client",
+        "documentation": {}
+    }
+]

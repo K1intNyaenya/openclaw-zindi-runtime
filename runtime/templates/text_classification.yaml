@@ -1,0 +1,14 @@
+name: text_classification
+task_type: nlp
+metric_name: log_loss
+model_name: linear_text_baseline
+validation:
+  strategy: stratified_kfold
+  n_splits: 5
+prediction_type: probability
+ensemble:
+  enabled: false
+  strategy: none
+notes:
+  - Start with TF-IDF + linear baseline
+  - Move to transformers only if justified

@@ -1,0 +1,28 @@
+template_name: time_series_basic
+task_type: regression
+metric_name: rmse
+model_name: catboost
+id_column: ID
+target_column: radiation (W/m2)
+submission_strategy: duplicate_single_target_to_all_submission_columns
+submission_limits:
+- 10 submissions per day
+- maximum of 10 submissions
+rule_hints:
+- evaluation metric
+- rules
+- leaderboard
+- private leaderboard
+- public leaderboard
+confidence_notes:
+- manually set target_column from Train.csv schema
+- sample submission uses TargetMBE and TargetRMSE while train target is radiation
+  (W/m2)
+- current baseline duplicates one regression prediction into both submission columns
+  as a placeholder strategy
+- using CatBoost to handle categorical columns safely in baseline training
+dataset_metadata:
+  train_path: runtime/artifacts/data/tahmo-incoming-solar-radiation-prediction-challenge/Train.csv
+  test_path: runtime/artifacts/data/tahmo-incoming-solar-radiation-prediction-challenge/Test.csv
+  sample_submission_path: runtime/artifacts/data/tahmo-incoming-solar-radiation-prediction-challenge/SampleSubmission.csv
+  categorical_features: []
